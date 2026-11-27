@@ -161,3 +161,12 @@ a {
     transition: none !important;
   }
 }
+
+/* Site-wide notice above the app bar. */
+.notice {
+  background: var(--ink);
+  color: var(--bone);
+  font-size: 14px;
+  padding: 10px 0;
+  text-align: center;
+}

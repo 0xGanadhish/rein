@@ -18,6 +18,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body>
+        <div className="notice" role="status">
+          <div className="container">
+            Rein&rsquo;s services are temporarily terminated. Orders, verdicts and the API are offline for now.
+          </div>
+        </div>
         <NearWalletProvider network={network} desk={desk}>
           {children}
         </NearWalletProvider>
