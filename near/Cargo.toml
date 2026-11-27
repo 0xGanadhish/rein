@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["desk", "mocks/ft", "mocks/signer"]
+exclude = ["cleanup"]
 
 [workspace.dependencies]
 near-sdk = "5.30.0"

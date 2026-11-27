@@ -1,0 +1,27 @@
+[package]
+name = "desk-cleanup"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+near-sys = "0.4.1"
+
+# Standalone, outside the desk workspace: a no_std cdylib only builds for wasm32 with panic = "abort".
+[workspace]
+
+[profile.dev]
+panic = "abort"
+overflow-checks = true
+
+[profile.release]
+codegen-units = 1
+opt-level = "z"
+lto = true
+debug = false
+panic = "abort"
+overflow-checks = true
